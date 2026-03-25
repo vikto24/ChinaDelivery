@@ -1,6 +1,11 @@
 {% load static %}
-<section class="section section--white cooperation" id="cooperation">
-    <div class="container">
+<section class="section cooperation" id="cooperation">
+    <!-- Parallax background -->
+    <div class="coop-bg-clip" aria-hidden="true">
+        <div class="coop-bg-fixed" style="background-image: url('{% static 'landing/images/spivpra.webp' %}');"></div>
+    </div>
+
+    <div class="container" style="position: relative; z-index: 1;">
         <div class="section-header">
             <span class="section-label">Як ми працюємо</span>
             <h2 class="section-title">Варіанти співпраці</h2>

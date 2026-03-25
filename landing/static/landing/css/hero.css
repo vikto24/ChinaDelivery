@@ -10,6 +10,7 @@
     padding-top: var(--header-h);
     overflow: hidden;
     color: var(--color-white);
+    margin-bottom: -1px;
 }
 
 /* ---- Background ---- */
@@ -18,12 +19,18 @@
     position: absolute;
     inset: 0;
     z-index: 0;
-    background: linear-gradient(155deg,
-        var(--hero-bg-1) 0%,
-        var(--hero-bg-2) 40%,
-        var(--hero-bg-3) 72%,
-        var(--hero-bg-4) 100%
-    );
+    background-color: var(--hero-bg-1);
+    background-image:
+        linear-gradient(155deg,
+            rgba(6, 15, 34, 0.9) 0%,
+            rgba(10, 30, 72, 0.8) 40%,
+            rgba(18, 72, 160, 0.6) 72%,
+            rgba(30, 114, 216, 0.4) 100%
+        ),
+        url('../images/hiro.webp');
+    background-size: cover;
+    background-position: center bottom;
+    background-repeat: no-repeat;
 }
 
 /* Atmospheric glow orbs */
@@ -104,7 +111,7 @@
 .hero-title {
     font-family: var(--font-heading);
     font-size: clamp(2.6rem, 4vw, 1.7rem);
-    font-weight: var(--fw-heavy);
+    font-weight: 500;
     line-height: 1.1;
     letter-spacing: 0.04em;
     color: var(--color-white);
@@ -345,7 +352,7 @@
 .hero-stat strong {
     font-family: var(--font-heading);
     font-size: var(--text-2xl);
-    font-weight: var(--fw-black);
+    font-weight: 500;
     color: var(--color-white);
     line-height: 1;
     letter-spacing: -0.02em;

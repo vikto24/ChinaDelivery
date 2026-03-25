@@ -7,6 +7,7 @@
     color: rgba(255,255,255,.72);
     position: relative;
     overflow: hidden;
+    margin-top: -1px;
 }
 
 .site-footer::after {
@@ -20,6 +21,11 @@
     pointer-events: none;
     opacity: 0.4;
     mix-blend-mode: soft-light;
+}
+
+.site-footer > .wave-sep {
+    position: relative;
+    z-index: 2;
 }
 
 .footer-inner {
