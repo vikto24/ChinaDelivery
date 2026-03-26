@@ -34,8 +34,10 @@ class SiteSettingsAdmin(SingletonModelAdmin):
             "fields": (
                 "cta_1_title",
                 "cta_1_text",
+                "cta_1_button_text",
                 "cta_2_title",
                 "cta_2_text",
+                "cta_2_button_text",
             ),
         }),
         ("📬 Контактна форма", {

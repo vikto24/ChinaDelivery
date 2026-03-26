@@ -60,6 +60,16 @@ class SiteSettings(SingletonModel):
         "CTA банер 2 — підзаголовок", max_length=200,
         default="Отримаєте персональний розрахунок та варіанти оптимізації маршруту з фіксованими строками",
     )
+    cta_1_button_text = models.CharField(
+        "CTA банер 1 — текст кнопки", max_length=80,
+        default="Отримати розрахунок",
+    )
+    cta_2_button_text = models.CharField(
+        "CTA банер 2 — текст кнопки (перехід до форми в hero)",
+        max_length=80,
+        default="Перейти до форми",
+        help_text="Кнопка веде до форми заявки у верхній секції сторінки.",
+    )
 
     # --- Contact form ---
     contact_form_title = models.CharField(
