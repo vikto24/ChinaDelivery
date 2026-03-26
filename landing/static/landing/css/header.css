@@ -37,6 +37,11 @@
     transition: filter var(--t-fast);
 }
 
+/* Фірмовий PNG з білою підкладкою: на темному hero multiply прибирає «прямокутник» */
+.header-logo img.logo-wingo {
+    mix-blend-mode: multiply;
+}
+
 /* White logo on transparent header (over dark hero) */
 .site-header:not(.is-scrolled) .header-logo-default { display: none; }
 .site-header:not(.is-scrolled) .header-logo-white   { display: block; }
